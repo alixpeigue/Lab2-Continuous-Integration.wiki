@@ -10,7 +10,7 @@ When creating a branch to solve an issue, use the naming convention `<issue numb
 
 ## Pull Request
 
-Create a pull request for the branch that you created. The title should start with `Feat: ` or `Fix: ` or `Doc: ` or `Refactor: `, then a very brief description.
+Create a pull request for the branch that you created. The title should start with `Feat: ` or `Fix: ` or `Doc: ` or `Refactor: `, then the issue number then a very brief description. So for example: `Feat: #18 add functionality to persist test results on disk`
 
 The body should be a more thorough description. Always add `Closes #<issue-number>` at the end of the PR body.
 
