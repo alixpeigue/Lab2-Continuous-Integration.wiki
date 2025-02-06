@@ -16,4 +16,4 @@ The body should be a more thorough description. Always add `Closes #<issue-numbe
 
 ## Merging
 
-Merging should always be done by squash and rebase. The use of any other merge method if squash and rebase is somehow not the best strategy for a PR should be discussed in the PR.
+Merging should always be done by squash and merge. The use of any other merge method if squash is somehow not the best strategy for a PR should be discussed in the PR.
